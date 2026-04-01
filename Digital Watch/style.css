@@ -1,0 +1,97 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #ffffff;
+}
+.conatiner {
+    text-align: center;
+    background-color: #06615cbb;
+    padding: 20px ;
+    border-radius:  80px;
+    box-shadow: 0px 0px 20px 20px rgba(0, 243, 211, 0.5);
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+    /* all days time k left side pr curve mein show hon gy wite side pr date ho gi active day diff coor ho ga */    
+  #date {
+    color: #0ac5c5de;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+        margin-left: 10px;
+           background-color: #ffffff;
+    color: #08828b;
+        border-radius: 20px;
+    padding: 10px 20px;
+    box-shadow: 0px 0px 15px 8px rgba(0, 243, 211, 0.5);
+
+}
+#day {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+    box-shadow: 0px 0px 15px 8px rgba(0, 243, 211, 0.5);
+}
+#time {
+    color: #ffffff;
+    font-size: 80px;
+    font-weight: bold;
+}
+#am {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* show days in curve and active day diff color */
+#day {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    color: #08828b;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+#day.active {
+    background-color: #ffffff;
+    color: #0ab9b1;
+
+}
+.clock {
+    color: #08828b;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+@media (max-width: 768px) {
+    .conatiner {
+        flex-direction: column;
+    }
+    .clock {
+        font-size: 25px;
+    }
+    #time {
+        font-size: 50px;
+    }
+    #date, #day, #am {
+        font-size: 20px;
+    }
+}
+
+/* time changes with animation */
+#time {
+    transition: all 0.5s ease-in-out;
+}
+/* seconds k liye animation */
+#time span {
+    display: inline-block;
+    transition: all 0.5s ease-in-out;
+}
